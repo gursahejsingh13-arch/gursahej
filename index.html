@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gursahej Singh — Internship Project</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Gursahej Singh</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="project.html">Project</a>
+        <a href="about.html">About</a>
+        <a href="mailto:gursahej@gmail.com">Contact</a>
+      </nav>
+      <button id="menuToggle" class="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Web Development Internship Project</h1>
+          <p class="lead">A practical internship experience building responsive websites using HTML, CSS & JavaScript. Presented by <strong>Gursahej Singh</strong>.</p>
+          <div class="hero-cta">
+            <a class="btn" href="project.html">View Project</a>
+            <a class="btn ghost" href="about.html">Download CV</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="assets/hero-placeholder.png" alt="Website preview placeholder">
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <article class="card">
+        <h3>Objective</h3>
+        <p>Create a responsive, accessible website showcasing the internship project — from requirements to deployment.</p>
+      </article>
+      <article class="card">
+        <h3>Technologies</h3>
+        <p>HTML5 · CSS3 · JavaScript · Git · GitHub Pages</p>
+      </article>
+      <article class="card">
+        <h3>Outcome</h3>
+        <p>Responsive project website, project documentation, demo screenshots and code repository.</p>
+      </article>
+    </section>
+
+    <section class="cta container">
+      <h2>Ready to present</h2>
+      <p>Use this site in your viva or submit the project link to your college. Deploying is easy — see instructions below.</p>
+      <a class="btn" href="#deploy">How to Deploy</a>
+    </section>
+
+    <section id="deploy" class="deploy container">
+      <h3>Deploy quickly</h3>
+      <ol>
+        <li>Initialize git & push to GitHub: <code>git init &amp; git add . &amp; git commit -m "site"</code></li>
+        <li>Create a repository on GitHub and push: <code>git remote add origin &lt;repo-url&gt; &amp; git push -u origin main</code></li>
+        <li>Enable GitHub Pages from repository settings (branch: <code>main</code>, folder: <code>/ (root)</code>).</li>
+      </ol>
+      <p class="muted">Or upload the folder to Netlify / Vercel for one-click deploy.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Gursahej Singh — Web Development Internship Project</p>
+      <p class="muted">Branch: Electronics & Communication Engineering · Roll No: 22ECE123</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
